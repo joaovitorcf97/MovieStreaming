@@ -13,6 +13,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.tooling.preview.Preview
+import com.example.moviestreaming.presenter.splash.SplashScreen
 import com.example.moviestreaming.ui.theme.MovieStreamingTheme
 import com.example.moviestreaming.ui.theme.MyColorScheme
 
@@ -22,18 +23,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             MovieStreamingTheme {
-                Scaffold(modifier = Modifier
-                    .fillMaxSize(),
-                    containerColor = MovieStreamingTheme.colorScheme.backgroundColor
-                ) { innerPadding ->
-                    Text(
-                        text = "Hello!",
-                        modifier = Modifier.padding(innerPadding),
-                        style = TextStyle(
-                            color = MovieStreamingTheme.colorScheme.textColor
-                        )
-                    )
-                }
+                SplashScreen()
             }
         }
     }
